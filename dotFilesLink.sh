@@ -78,6 +78,13 @@ setup_pet() {
   make_ln pet_config.toml $PET_CONFIG_DIR/config.toml
 }
 
+setup_ripgrep() {
+  RIPGREP_CONFIG_DIR=$HOME/.config/ripgrep
+
+  check_and_mkdir $RIPGREP_CONFIG_DIR
+  make_ln ripgreprc $RIPGREP_CONFIG_DIR/config
+}
+
 make_dotfile_ln zprofile
 make_dotfile_ln zshenv
 make_dotfile_ln zshrc
@@ -98,3 +105,4 @@ setup_peco
 setup_karabiner
 setup_mise
 setup_pet
+setup_ripgrep

@@ -92,6 +92,8 @@ if [[ `uname` == 'Darwin' ]]; then
     export PATH="$HOME/flutter/bin/cache/dart-sdk/bin:$PATH"
     export PATH="$HOME/flutter/.pub-cache/bin:$PATH"
   fi
+
+  export RIPGREP_CONFIG_PATH="$HOME/.config/ripgrep/config"
 elif [[ `uname` == 'Linux' ]]; then
   # for rbenv
   if which rbenv > /dev/null; then

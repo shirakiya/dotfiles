@@ -1,0 +1,25 @@
+# すべてのignoreファイル指定のファイルを検索対象にする
+--no-ignore
+--hidden
+
+# 検索対象から除外する
+--glob=!.git/
+--glob=!.DS_Store
+# 依存パッケージ・仮想環境
+--glob=!node_modules/
+--glob=!.venv/
+--glob=!venv/
+--glob=!vendor/
+--glob=!.yarn/
+--glob=!.pnpm-store/
+# ツール・フレームワークのキャッシュ
+--glob=!__pycache__/
+--glob=!.pytest_cache/
+--glob=!.mypy_cache/
+--glob=!.ruff_cache/
+--glob=!.next/
+--glob=!.nuxt/
+--glob=!.turbo/
+--glob=!.vite/
+--glob=!.terraform/
+--glob=!cdk.out/
